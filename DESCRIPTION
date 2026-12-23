@@ -19,7 +19,7 @@ Description: Format numbers, percentages and currencies, and label 'ggplot2'
     placement. Locale data is sourced from the Unicode Common Locale Data
     Repository (CLDR, <https://cldr.unicode.org>) via the 'i18n' package,
     covering several hundred locales in addition to dedicated helpers for
-    Germany, Switzerland and the United States.
+    27 countries across the G20 and Europe.
 License: MIT + file LICENSE
 Encoding: UTF-8
 Roxygen: list(markdown = TRUE)
